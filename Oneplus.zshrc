@@ -149,7 +149,7 @@ function histgrep {
   [[ -n ${1-} ]] || { echo "用法: histgrep <关键词>" >&2; return 1; }
   fc -l 1 | grep -i -- "$1"
 }
-function zinit{
+function zinit {
   init_vars
   init_keybindings
   init_alias
